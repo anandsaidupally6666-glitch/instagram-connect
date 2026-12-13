@@ -40,7 +40,8 @@ Keep this file private. Do not upload it to GitHub.
 
 ## 4. Run
 
-    node --env-file=.env server.js
+https://YOUR-PUBLIC-API-HOST/webhooks/razorpay
+
 
 Open your **HTTPS** address (not `localhost`) and press **Connect Instagram**.
 
